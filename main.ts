@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Don't worry about me — the dry soil and I have an understanding now: I drop one leaf a day, and you pretend not to notice.";
+  "Take your time — the dry soil and I have an understanding now: I drop one leaf a day onto your keyboard, and you pretend not to notice.";
 
 // The sealed gate: /output/entry.txt must be UTF-8 text of 1 to 200
 // characters, not only white space, on a single line. Refuse to write
