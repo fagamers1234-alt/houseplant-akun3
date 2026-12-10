@@ -2,8 +2,8 @@
 // make.fun competition u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47
 //
 // Writes ONE line: the note a neglected houseplant leaves for the person
-// who forgot to water it, to /output/entry.txt (or
-// $MAKEFUN_OUTPUT_DIR/entry.txt).
+// who forgot to water it — polite on the surface, cutting underneath —
+// to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -14,7 +14,7 @@ const LINE =
 // characters, not only white space, on a single line. Refuse to write
 // an entry that would fail it instead of submitting a dead line.
 if (LINE.length < 1 || LINE.length > 200) {
-  throw new Error(`entry line is ${LINE.length} characters, must be 1-200`);
+  throw new Error(`entry is ${LINE.length} chars, gate is 1-200`);
 }
 if (LINE.includes("\n") || LINE.trim().length === 0) {
   throw new Error("entry must be a single non-blank line");
